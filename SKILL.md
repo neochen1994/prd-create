@@ -329,7 +329,7 @@ e) 数据库设计：
 
 - 文件名：{产品名}PRD_V{版本号}.docx
 - 保存位置：用户桌面
-- 文档结构：按PRD撰写规范（见记忆 skill_prd_writing.md）
+- 文档结构：按 Phase 6 的格式规范生成（11个章节，完整表格列定义）
 
 ## 与voice-preprocess的关系
 
